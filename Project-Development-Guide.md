@@ -35,4 +35,18 @@ All class names should be in `PascalCase`.
 ### Functions
 All function names should be in `camelCase`.
 
+
+## Run the server
+
+You can run the server by executing
+
+```shell
+npm run dev
+```
+
+## Compile the front end
+```shell
+npm run build-webpack
+```
+
 # Please squash your commit when you merge your PR.
